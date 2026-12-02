@@ -10,7 +10,7 @@ export const SECTION_INFO: Record<
     timeLimitSec: 35 * 60,
     timed: false,
     questionCount: 50,
-    blurb: "Short dialogs, longer conversations and talks. Each recording plays only once.",
+    blurb: "Short dialogs, longer conversations and talks. Play each recording as often as you like.",
   },
   structure: {
     title: "Structure & Written Expression",

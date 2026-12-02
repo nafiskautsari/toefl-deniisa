@@ -56,4 +56,4 @@ Keyboard shortcuts in Structure and Reading: **A–D** to answer, **← / →** 
 ## Troubleshooting
 
 - **No sound in Listening:** use Chrome or Edge, check your volume, and run the audio check on the start screen. If a recording stops, press *Leave test → Cancel* to replay the current item.
-- **"You already have a test in progress":** continue it from Home, or discard it there.
+- **Unfinished tests:** they're all listed on Home, each with Continue and Discard. You can start a new test anytime without losing them.

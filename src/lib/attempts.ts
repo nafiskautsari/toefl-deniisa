@@ -90,13 +90,13 @@ export async function getAttemptState(id: string): Promise<AttemptState | null> 
   return toState(row, sectionRows, answerRows);
 }
 
-export async function getActiveAttempt(): Promise<AttemptRow | null> {
+/** All unfinished attempts, most recently used first. Several can be in progress at once. */
+export async function getActiveAttempts(): Promise<AttemptRow[]> {
   const db = await getDb();
-  const row = await db.query.attempts.findFirst({
+  return db.query.attempts.findMany({
     where: eq(attempts.status, "in_progress"),
     orderBy: desc(attempts.updatedAt),
   });
-  return row ?? null;
 }
 
 export interface HistoryEntry {
@@ -154,8 +154,6 @@ function currentSectionOf(row: AttemptRow): SectionKey {
 
 export async function createAttempt(mode: AttemptMode, section?: SectionKey, testId?: string): Promise<string> {
   const db = await getDb();
-  const active = await getActiveAttempt();
-  if (active) throw new AttemptError("You already have a test in progress. Continue or discard it first.");
   const test = getTest(testId);
   const sections = mode === "full" ? SECTION_ORDER : [section!];
   if (mode === "section" && !section) throw new AttemptError("Choose a section to practice.");

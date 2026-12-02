@@ -6,10 +6,11 @@ import { saveProgressAction } from "@/actions/attempt";
 import { PART_LABELS } from "@/lib/content/build";
 import type { PublicSection } from "@/lib/content/types";
 import { buildListeningSteps, type ListeningStep } from "@/lib/listening/sequence";
-import { cancelSpeech, isCancelled, isSpeechSupported, speakLines } from "@/lib/tts/speaker";
+import { cancelSpeech, isCancelled, isSpeechSupported, isUnavailable, speakLines, speechHelp } from "@/lib/tts/speaker";
 import { formatClock } from "@/lib/format";
 import { Button } from "../ui/Button";
 import { OptionList } from "./OptionList";
+import { QuestionNav } from "./QuestionNav";
 import { TopBar } from "./TopBar";
 import { useSectionClock } from "./useSectionClock";
 import type { AnswerMap, Snapshot } from "./Runner";
@@ -91,7 +92,11 @@ export function ListeningRunner({
             await speakLines(s.lines);
           } catch (err) {
             if (isCancelled(err) || token.cancelled) return;
-            setError("The audio stopped unexpectedly. Press Leave test → Cancel to replay this item.");
+            setError(
+              isUnavailable(err)
+                ? speechHelp()
+                : "The audio stopped unexpectedly. Press Leave test → Cancel to replay this item.",
+            );
             return;
           }
         } else {
@@ -139,7 +144,8 @@ export function ListeningRunner({
         onLeave={onLeave}
       />
 
-      <div className="mx-auto flex w-full max-w-3xl flex-1 flex-col px-5 py-8">
+      <div className="mx-auto grid w-full max-w-[90rem] flex-1 items-start gap-5 px-5 py-5 lg:grid-cols-[minmax(0,1fr)_16rem]">
+        <main className="flex min-h-[calc(100vh-7rem)] min-w-0 flex-col rounded-2xl border border-line p-6 md:p-8">
         <p className="mb-6 text-xs font-medium uppercase tracking-wider text-muted">{PART_LABELS[q.part as "A" | "B" | "C"]}</p>
 
         {error ? (
@@ -213,6 +219,17 @@ export function ListeningRunner({
             )}
           </>
         )}
+        </main>
+        <QuestionNav
+          section={section}
+          answers={answers}
+          current={qIndex}
+          footer={
+            <p className="text-[11px] leading-snug text-muted">
+              Listening is paced by the audio, so you can&apos;t jump between questions.
+            </p>
+          }
+        />
       </div>
     </div>
   );

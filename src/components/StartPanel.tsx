@@ -1,13 +1,24 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import { useFormStatus } from "react-dom";
 import { Volume2 } from "lucide-react";
 import { startAttemptAction } from "@/actions/attempt";
 import { Card } from "./AppShell";
 import { Button } from "./ui/Button";
 import { Heart } from "./ui/Heart";
-import { cancelSpeech, getVoiceMap, isSpeechSupported, speakLines, type VoiceMap } from "@/lib/tts/speaker";
+import {
+  cancelSpeech,
+  getVoiceMap,
+  isBrave,
+  isSpeechSupported,
+  isUnavailable,
+  speakLines,
+  speechHelp,
+  type VoiceMap,
+} from "@/lib/tts/speaker";
+
+const noopSubscribe = () => () => {};
 
 const SAMPLE = [
   { speaker: "narrator" as const, text: "This is an audio check." },
@@ -20,6 +31,7 @@ export function StartPanel({ mode, section, needsAudio }: { mode: "full" | "sect
   const [playing, setPlaying] = useState(false);
   const [voices, setVoices] = useState<VoiceMap | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const brave = useSyncExternalStore(noopSubscribe, isBrave, () => false);
 
   async function playSample() {
     if (!isSpeechSupported()) {
@@ -31,8 +43,9 @@ export function StartPanel({ mode, section, needsAudio }: { mode: "full" | "sect
     try {
       setVoices(await getVoiceMap());
       await speakLines(SAMPLE);
-    } catch {
-      /* cancelled */
+      setVoices(await getVoiceMap()); // may have changed if a broken voice was skipped
+    } catch (err) {
+      if (isUnavailable(err)) setError(speechHelp());
     } finally {
       setPlaying(false);
     }
@@ -62,7 +75,11 @@ export function StartPanel({ mode, section, needsAudio }: { mode: "full" | "sect
             </p>
           )}
           {error && <p className="mt-3 text-sm text-red-700">{error}</p>}
-          <p className="mt-3 text-xs text-muted">Tip: Chrome or Edge give the most natural voices.</p>
+          <p className="mt-3 text-xs text-muted">
+            {brave
+              ? "Using Brave? If you hear nothing, turn Brave Shields off for this site (lion icon in the address bar) and reload, or use Edge or Chrome."
+              : "Tip: Chrome or Edge give the most natural voices."}
+          </p>
         </div>
       )}
 

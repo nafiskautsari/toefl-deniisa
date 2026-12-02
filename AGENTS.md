@@ -42,7 +42,7 @@ Optional checks: `npm test` (all tests should pass) and `npm run content:check` 
 
 ## 4. Starting it again later
 
-Every time she wants to practice: open a terminal in the project folder, run `npm run dev`, and open http://localhost:3000. Stop the server with `Ctrl + C`. Her progress and history are kept between runs. An unfinished test resumes from **Home → Continue your test**.
+Every time she wants to practice: open a terminal in the project folder, run `npm run dev`, and open http://localhost:3000. Stop the server with `Ctrl + C`. Her progress and history are kept between runs. Unfinished tests are listed on Home under **Continue your test(s)**. Several can be open at once, and starting a new one never affects them.
 
 ## 5. Getting updates from Nafis
 
@@ -67,7 +67,6 @@ Then start it as usual. This never touches her history: `data/` is git-ignored.
 |---|---|
 | No sound in Listening | Use Chrome or Edge, check system volume, use **Play sample** on the start screen. If a recording stops mid-test: **Leave test → Cancel** replays the current item. |
 | Only one robotic voice | The OS has few English voices installed. On Windows: Settings → Time & language → Speech → add English voices. Edge's online "Natural" voices sound best. |
-| "You already have a test in progress" | Go to Home → **Continue** or **Discard**. Only one test can be in progress at a time. |
 | `node: command not found` after installing | Open a new terminal (PATH is refreshed only for new shells). |
 | `npm install` fails on `@libsql` | Check `node -v` ≥ 20.9 and that the machine is 64-bit. Delete `node_modules` and run `npm install` again. |
 | Page shows a build error after `git pull` | Run `npm install` again, then restart `npm run dev`. |

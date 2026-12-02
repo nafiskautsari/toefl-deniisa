@@ -17,7 +17,7 @@ export function TopBar({
 }) {
   return (
     <header className="sticky top-0 z-20 border-b border-line bg-white">
-      <div className="mx-auto flex h-14 max-w-6xl items-center gap-4 px-5">
+      <div className="mx-auto flex h-14 max-w-[90rem] items-center gap-4 px-5">
         <div className="flex min-w-0 flex-1 items-center gap-3">
           <span className="truncate font-semibold text-ink">{title}</span>
           {progress && <span className="shrink-0 text-sm text-muted">{progress}</span>}

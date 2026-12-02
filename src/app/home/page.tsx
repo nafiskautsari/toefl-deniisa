@@ -6,18 +6,16 @@ import { ConfirmSubmit } from "@/components/ConfirmSubmit";
 import { LinkButton } from "@/components/ui/Button";
 import { Heart } from "@/components/ui/Heart";
 import { personal } from "@/config/personal";
-import { getActiveAttempt, getHistory } from "@/lib/attempts";
+import { getActiveAttempts, getHistory } from "@/lib/attempts";
 import { SECTION_INFO } from "@/lib/content/sections";
 import type { SectionKey } from "@/lib/content/types";
 import { formatDate, formatDateTime } from "@/lib/format";
 
 export const dynamic = "force-dynamic";
 
-export default async function HomePage({ searchParams }: PageProps<"/home">) {
-  const { notice } = await searchParams;
-  const [active, history] = await Promise.all([getActiveAttempt(), getHistory()]);
+export default async function HomePage() {
+  const [active, history] = await Promise.all([getActiveAttempts(), getHistory()]);
   const lastFull = history.find((h) => h.mode === "full");
-  const activeSections = active ? (JSON.parse(active.sections) as SectionKey[]) : [];
 
   return (
     <AppShell>
@@ -28,40 +26,43 @@ export default async function HomePage({ searchParams }: PageProps<"/home">) {
         <p className="mt-2 text-muted">What would you like to do today?</p>
       </div>
 
-      {notice === "active" && (
-        <div className="mb-6 rounded-xl border border-pink-tint bg-pink-soft px-4 py-3 text-sm text-pink-strong">
-          You already have a test in progress. Continue it or discard it before starting a new one.
-        </div>
-      )}
-
-      {active && (
+      {active.length > 0 && (
         <Card className="mb-8 border-pink-accent/40 bg-pink-soft">
-          <div className="flex flex-wrap items-center justify-between gap-4">
-            <div>
-              <p className="text-sm font-medium uppercase tracking-wide text-pink-strong">Continue your test</p>
-              <p className="mt-1 text-lg font-semibold">
-                {active.mode === "full" ? "Full Test" : `${SECTION_INFO[activeSections[0]].title} practice`}
-              </p>
-              <p className="mt-1 text-sm text-muted">
-                Currently on: {SECTION_INFO[activeSections[active.currentSectionIdx]].title} · last saved{" "}
-                {formatDateTime(active.updatedAt)}
-              </p>
-            </div>
-            <div className="flex items-center gap-2">
-              <form action={discardFromHomeAction}>
-                <input type="hidden" name="id" value={active.id} />
-                <ConfirmSubmit
-                  message="Discard this attempt? It will be deleted and won't count in your history."
-                  className="text-sm"
-                >
-                  Discard
-                </ConfirmSubmit>
-              </form>
-              <LinkButton href={`/attempt/${active.id}`} size="lg">
-                <PlayCircle size={18} /> Continue
-              </LinkButton>
-            </div>
-          </div>
+          <p className="text-sm font-medium uppercase tracking-wide text-pink-strong">
+            {active.length === 1 ? "Continue your test" : `Continue your tests (${active.length})`}
+          </p>
+          <ul className="mt-2 divide-y divide-pink-tint">
+            {active.map((a) => {
+              const sections = JSON.parse(a.sections) as SectionKey[];
+              return (
+                <li key={a.id} className="flex flex-wrap items-center justify-between gap-4 py-3">
+                  <div>
+                    <p className="text-lg font-semibold">
+                      {a.mode === "full" ? "Full Test" : `${SECTION_INFO[sections[0]].title} practice`}
+                    </p>
+                    <p className="mt-0.5 text-sm text-muted">
+                      {a.mode === "full" && `Currently on: ${SECTION_INFO[sections[a.currentSectionIdx]].title} · `}
+                      last saved {formatDateTime(a.updatedAt)}
+                    </p>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <form action={discardFromHomeAction}>
+                      <input type="hidden" name="id" value={a.id} />
+                      <ConfirmSubmit
+                        message="Discard this attempt? It will be deleted and won't count in your history."
+                        className="text-sm"
+                      >
+                        Discard
+                      </ConfirmSubmit>
+                    </form>
+                    <LinkButton href={`/attempt/${a.id}`}>
+                      <PlayCircle size={18} /> Continue
+                    </LinkButton>
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
         </Card>
       )}
 
@@ -78,13 +79,9 @@ export default async function HomePage({ searchParams }: PageProps<"/home">) {
             about 2 hours, strict timing like the real exam.
           </p>
           <div className="mt-6">
-            {active ? (
-              <span className="text-sm text-muted">Finish or discard your current test first.</span>
-            ) : (
-              <LinkButton href="/attempt/new?mode=full" size="lg">
-                Start Full Test
-              </LinkButton>
-            )}
+            <LinkButton href="/attempt/new?mode=full" size="lg">
+              {active.some((a) => a.mode === "full") ? "Start a new Full Test" : "Start Full Test"}
+            </LinkButton>
           </div>
         </Card>
 

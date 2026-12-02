@@ -56,14 +56,15 @@ All questions are 4-option multiple choice (A–D).
 
 ### 5.2 Section Practice (timed)
 - Pick one section (Listening, Structure or Reading) from the test.
-- Same rules and real timer as that section in Full Test mode.
+- Structure and Reading: same rules and real timer as in Full Test mode.
+- **Listening practice works differently from the strict full test.** It uses the same CBT layout as Structure and Reading: Previous / Next are always available, the number panel is clickable, and questions can be flagged. Each question has its **own audio player** (play button, elapsed time, progress bar, length). Nothing plays automatically. Pressing play plays the item (Part A: dialog + question; Parts B/C: the conversation or talk + that question), and pressing it again replays it. There's no time limit; the time spent is shown and recorded. Because browser speech doesn't report its length, the player shows an estimate. The full test stays audio-paced and play-once.
 - Ends with that section's converted score and a full review.
 
 ### 5.3 Resume
 - Answers, current position and remaining time are saved to the DB on every change (and every ~5 s for the timer).
 - If the tab is closed or refreshed, the dashboard shows **"Continue your test"** and the attempt resumes at the same point. **The timer is paused while the app is closed.**
 - Listening resumes at the start of the current item (its audio replays once from the beginning).
-- Only one in-progress attempt at a time. The user can also abandon it ("Discard attempt", with confirmation).
+- **Several attempts can be in progress at once.** Starting a new full test or practice never affects unfinished ones. Home lists every unfinished attempt (most recent first), each with **Continue** and **Discard** (with confirmation).
 
 ### 5.4 Leave test (all modes)
 - Every test screen in **every mode** (Full Test, including strict mode, and Section Practice) has a **"Leave test"** button in the top bar. This includes Listening, instructions, break and section-intro screens.
@@ -159,7 +160,7 @@ Chosen by total (or section) score band and defined in `personal.ts`, for exampl
 | `/attempt/[id]/review` | Review |
 | `/history` | Score history |
 
-**Test runner layout:** top bar (section name · question X of Y · timer · tiny heart · **Leave test**) → question area → bottom bar (Back / Next, navigator toggle, Finish section). Listening has no Back/Next; it advances automatically.
+**Test runner layout (CBT style):** top bar (section name · question X of Y · timer · tiny heart · **Leave test**). Below it, the question area on the left (with Flag for review, Previous / Next) and a **question-number panel on the right**. The panel groups the numbers by part or passage, shows current / answered / not answered / flagged with a legend and answered count, and has the **Finish section** button. In Reading, the full passage sits above the question in a compact font with no inner scrolling (the page scrolls down to the question) and the panel stays on the right. Previous / Next are centered together under the question. In Listening the panel only shows progress: the numbers can't be clicked, because the section advances with the audio.
 
 ## 11. Technical design
 

@@ -1,8 +1,6 @@
 import { redirect } from "next/navigation";
 import { AppShell, Card } from "@/components/AppShell";
 import { StartPanel } from "@/components/StartPanel";
-import { LinkButton } from "@/components/ui/Button";
-import { getActiveAttempt } from "@/lib/attempts";
 import { isSectionKey, SECTION_INFO } from "@/lib/content/sections";
 import { SECTION_ORDER, type SectionKey } from "@/lib/content/types";
 
@@ -14,7 +12,6 @@ export default async function NewAttemptPage({ searchParams }: PageProps<"/attem
   const section = sp.section;
   if (mode === "section" && !isSectionKey(section)) redirect("/practice");
 
-  const active = await getActiveAttempt();
   const sections: SectionKey[] = mode === "full" ? SECTION_ORDER : [section as SectionKey];
   const includesListening = sections.includes("listening");
 
@@ -25,18 +22,6 @@ export default async function NewAttemptPage({ searchParams }: PageProps<"/attem
       </h1>
       <p className="mt-2 text-muted">Please read the rules before you begin.</p>
 
-      {active ? (
-        <Card className="mt-8">
-          <p className="font-medium">You already have a test in progress.</p>
-          <p className="mt-1 text-sm text-muted">Continue it, or discard it from the Home page, before starting a new one.</p>
-          <div className="mt-4 flex gap-2">
-            <LinkButton href={`/attempt/${active.id}`}>Continue it</LinkButton>
-            <LinkButton href="/home" variant="secondary">
-              Back to Home
-            </LinkButton>
-          </div>
-        </Card>
-      ) : (
         <div className="mt-8 grid gap-6 lg:grid-cols-[1fr_22rem]">
           <Card>
             <h2 className="font-semibold">Sections</h2>
@@ -48,7 +33,11 @@ export default async function NewAttemptPage({ searchParams }: PageProps<"/attem
                     <td className="py-2.5 pr-3 font-medium">{SECTION_INFO[key].title}</td>
                     <td className="py-2.5 pr-3 text-muted">{SECTION_INFO[key].questionCount} questions</td>
                     <td className="py-2.5 text-right text-muted">
-                      {SECTION_INFO[key].timed ? `${SECTION_INFO[key].timeLimitSec / 60} min` : "≈ 35 min (audio-paced)"}
+                      {SECTION_INFO[key].timed
+                        ? `${SECTION_INFO[key].timeLimitSec / 60} min`
+                        : mode === "section"
+                          ? "no time limit"
+                          : "≈ 35 min (audio-paced)"}
                     </td>
                   </tr>
                 ))}
@@ -59,15 +48,30 @@ export default async function NewAttemptPage({ searchParams }: PageProps<"/attem
             <ul className="mt-3 list-disc space-y-2 pl-5 text-sm text-ink/90">
               {includesListening && (
                 <>
-                  <li>
-                    <b>Listening</b> is audio-paced. Each recording plays <b>only once</b> — there is no pause, replay or
-                    going back.
-                  </li>
-                  <li>
-                    After each spoken question you have <b>12 seconds</b> to answer before the test moves on. You can press{" "}
-                    <i>Next</i> to move on sooner.
-                  </li>
+                  {mode === "full" ? (
+                    <li>
+                      <b>Listening</b> is audio-paced. Each recording plays <b>only once</b> — there is no pause, replay or
+                      going back.
+                    </li>
+                  ) : (
+                    <li>
+                      This is <b>practice</b>: every question has its own audio player. Nothing plays until you press{" "}
+                      <b>play</b>, and you can play it again as often as you like.
+                    </li>
+                  )}
+                  {mode === "full" && (
+                    <li>
+                      After each spoken question you have <b>12 seconds</b> to answer before the test moves on. You can press{" "}
+                      <i>Next</i> to move on sooner.
+                    </li>
+                  )}
                 </>
+              )}
+              {mode === "section" && sections[0] === "listening" && (
+                <li>
+                  Move freely between questions with <b>Previous / Next</b> or the number panel, and flag any you want to
+                  come back to.
+                </li>
               )}
               {sections.some((s) => s !== "listening") && (
                 <li>
@@ -88,7 +92,6 @@ export default async function NewAttemptPage({ searchParams }: PageProps<"/attem
 
           <StartPanel mode={mode} section={mode === "section" ? sections[0] : undefined} needsAudio={includesListening} />
         </div>
-      )}
     </AppShell>
   );
 }

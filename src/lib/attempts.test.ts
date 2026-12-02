@@ -34,7 +34,6 @@ async function answerAll(id: string, key: "listening" | "structure" | "reading",
 describe("attempt lifecycle", () => {
   it("runs a full test through all three sections and scores 677 when everything is correct", async () => {
     const id = await A.createAttempt("full");
-    await expect(A.createAttempt("full")).rejects.toThrow(/already have a test/);
 
     for (const key of ["listening", "structure", "reading"] as const) {
       let s = (await A.getAttemptState(id))!;
@@ -89,9 +88,18 @@ describe("attempt lifecycle", () => {
     s = (await A.getAttemptState(id))!;
     expect(s.answers[test.sections.reading.questions[3].id]).toEqual({ choice: null, flagged: true });
 
-    expect((await A.getActiveAttempt())?.id).toBe(id);
+    // A second attempt can be started while this one is unfinished; both stay in progress.
+    const other = await A.createAttempt("full");
+    expect((await A.getActiveAttempts()).map((a) => a.id).sort()).toEqual([id, other].sort());
+
     await A.discardAttempt(id);
-    expect(await A.getActiveAttempt()).toBeNull();
+    expect((await A.getActiveAttempts()).map((a) => a.id)).toEqual([other]);
+    // The other attempt is untouched and still usable.
+    await A.beginSection(other);
+    await A.saveAnswer(other, test.sections.listening.questions[0].id, "B");
+    expect((await A.getAttemptState(other))!.answers[test.sections.listening.questions[0].id].choice).toBe("B");
+    await A.discardAttempt(other);
+    expect(await A.getActiveAttempts()).toEqual([]);
     const history = await A.getHistory();
     expect(history.some((h) => h.id === id)).toBe(false);
     expect(history).toHaveLength(2);

@@ -36,13 +36,7 @@ export async function startAttemptAction(formData: FormData): Promise<void> {
   const mode = formData.get("mode") === "section" ? "section" : "full";
   const section = formData.get("section");
   if (mode === "section" && !isSectionKey(section)) redirect("/practice");
-  let id: string;
-  try {
-    id = await createAttempt(mode, mode === "section" ? (section as SectionKey) : undefined);
-  } catch (err) {
-    if (err instanceof AttemptError) redirect("/home?notice=active");
-    throw err;
-  }
+  const id = await createAttempt(mode, mode === "section" ? (section as SectionKey) : undefined);
   revalidatePath("/home");
   redirect(`/attempt/${id}`);
 }

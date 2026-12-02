@@ -126,6 +126,7 @@ export function Runner({
       <SectionIntro
         section={section}
         label={sectionCount > 1 ? `Section ${sectionNo} of ${sectionCount}` : "Practice"}
+        practice={state.mode === "section"}
         onStart={begin}
         onLeave={openLeave}
         busy={busy}
@@ -134,7 +135,7 @@ export function Runner({
   } else if (state.phase === "break") {
     const next = state.sections[state.currentSectionIdx + 1];
     body = <BreakScreen finished={section.title} next={next} onContinue={continueBreak} onLeave={openLeave} busy={busy} />;
-  } else if (key === "listening") {
+  } else if (key === "listening" && state.mode === "full") {
     body = (
       <ListeningRunner
         key={`${state.id}-listening`}
@@ -179,7 +180,7 @@ export function Runner({
         onSaveAndLeave={saveAndLeave}
         onDiscard={discard}
         note={
-          state.phase === "questions" && key === "listening"
+          state.phase === "questions" && key === "listening" && state.mode === "full"
             ? "If you go back to the test, the current recording will play again from the start."
             : undefined
         }
@@ -196,12 +197,14 @@ export function Runner({
 function SectionIntro({
   section,
   label,
+  practice,
   onStart,
   onLeave,
   busy,
 }: {
   section: PublicSection;
   label: string;
+  practice: boolean;
   onStart: () => void;
   onLeave: () => void;
   busy: boolean;
@@ -226,7 +229,7 @@ function SectionIntro({
         <h1 className="mt-2 text-3xl font-semibold tracking-tight">{section.title}</h1>
         <p className="mt-2 text-muted">
           {section.questions.length} questions ·{" "}
-          {section.timed ? `${info.timeLimitSec / 60} minutes` : "about 35 minutes, paced by the audio"}
+          {section.timed ? `${info.timeLimitSec / 60} minutes` : practice ? "no time limit" : "about 35 minutes, paced by the audio"}
         </p>
         <div className="mt-8 space-y-4">
           {blocks.map((b) => (
@@ -238,7 +241,10 @@ function SectionIntro({
         </div>
         {section.key === "listening" && (
           <p className="mt-6 flex items-center gap-2 text-sm text-muted">
-            <Headphones size={16} /> Turn your sound on. Each recording plays only once.
+            <Headphones size={16} /> Turn your sound on.{" "}
+            {practice
+              ? "In practice, every question has its own audio player: press play to listen, and play again as often as you like."
+              : "Each recording plays only once."}
           </p>
         )}
         <Button size="lg" className="mt-8" onClick={onStart} disabled={busy}>

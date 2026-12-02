@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pink-accent: #e8457c;
+  --color-pink-strong: #d02f66;
+  --color-pink-tint: #fde7ef;
+  --color-pink-soft: #fff5f8;
+  --color-ink: #1f2430;
+  --color-muted: #6b7280;
+  --color-line: #e5e7eb;
+  --font-sans: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: Georgia, "Times New Roman", serif;
+}
+
+html,
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+/* Written Expression: underlined segments like the paper test */
+.we-seg {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 1.5px;
+}
+
+@keyframes floaty {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+.animate-floaty {
+  animation: floaty 4s ease-in-out infinite;
+}

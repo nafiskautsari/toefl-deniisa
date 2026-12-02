@@ -1,0 +1,290 @@
+{
+  "directions": {
+    "structure": "Questions 1–15 are incomplete sentences. Choose the one word or phrase that best completes the sentence.",
+    "written": "In questions 16–40, each sentence has four underlined words or phrases, marked A, B, C and D. Choose the one underlined word or phrase that must be changed for the sentence to be correct."
+  },
+  "structure": [
+    {
+      "id": "S-01",
+      "stem": "Most of the world's coffee ____ in tropical regions near the equator.",
+      "options": ["growing", "is grown", "grows it", "to grow"],
+      "answer": "B",
+      "explanation": "The sentence needs a main verb. Coffee does not grow itself here — it is grown by farmers — so the passive 'is grown' is correct."
+    },
+    {
+      "id": "S-02",
+      "stem": "____ in 1869, the transcontinental railroad linked the eastern and western United States.",
+      "options": ["It was completed", "Completing", "When completing", "Completed"],
+      "answer": "D",
+      "explanation": "A reduced passive clause is needed: '(Having been) completed in 1869, the railroad…'. 'It was completed' creates two sentences joined by a comma, and 'Completing' wrongly makes the railroad the one doing the completing."
+    },
+    {
+      "id": "S-03",
+      "stem": "The honeybee communicates the location of food ____ a series of movements known as a dance.",
+      "options": ["by performing", "performs", "it performs", "to be performed"],
+      "answer": "A",
+      "explanation": "'By + -ing' shows the method: the bee communicates by performing a dance. The other options add a second verb without a connector."
+    },
+    {
+      "id": "S-04",
+      "stem": "Not until the invention of the telescope ____ the moons of Jupiter.",
+      "options": ["astronomers could see", "could see astronomers", "could astronomers see", "astronomers see"],
+      "answer": "C",
+      "explanation": "When a sentence begins with 'Not until…', the auxiliary comes before the subject (inversion): 'could astronomers see'."
+    },
+    {
+      "id": "S-05",
+      "stem": "Glaciers form in areas ____ more snow falls in winter than melts in summer.",
+      "options": ["which", "where", "what", "when it"],
+      "answer": "B",
+      "explanation": "'Where' introduces a relative clause describing a place (areas). 'Which' would need a missing subject or object in the clause, but the clause is already complete."
+    },
+    {
+      "id": "S-06",
+      "stem": "The more carefully a scientist designs an experiment, ____ the results are likely to be.",
+      "options": ["reliable", "more reliable", "the most reliable", "the more reliable"],
+      "answer": "D",
+      "explanation": "The double comparative pattern is 'The more…, the more…'. The second half must also begin with 'the' + comparative: 'the more reliable'."
+    },
+    {
+      "id": "S-07",
+      "stem": "Emily Dickinson wrote nearly 1,800 poems, ____ were published during her lifetime.",
+      "options": ["but only a few of them", "only a few of them", "only a few", "of which only few of them"],
+      "answer": "A",
+      "explanation": "Two independent clauses joined by a comma need a conjunction such as 'but'. Without it (options B and C) the sentence is a comma splice; option D repeats 'of which' and 'of them'."
+    },
+    {
+      "id": "S-08",
+      "stem": "____ is a mixture of metals, such as bronze, which combines copper and tin.",
+      "options": ["Alloy", "When an alloy", "An alloy", "That an alloy"],
+      "answer": "C",
+      "explanation": "The sentence needs a subject. A singular countable noun needs an article: 'An alloy is a mixture…'."
+    },
+    {
+      "id": "S-09",
+      "stem": "Sound travels ____ through water than through air.",
+      "options": ["fast", "faster", "fastest", "more fast"],
+      "answer": "B",
+      "explanation": "'Than' signals a comparison, so the comparative form is needed. 'Fast' is a short word, so its comparative is 'faster', not 'more fast'."
+    },
+    {
+      "id": "S-10",
+      "stem": "It was in the 1920s ____ jazz became widely popular in American cities.",
+      "options": ["that", "when it", "which", "so"],
+      "answer": "A",
+      "explanation": "This is a cleft sentence for emphasis: 'It was + (focus) + that + clause'. 'That' is the required connector."
+    },
+    {
+      "id": "S-11",
+      "stem": "The koala spends most of its life in eucalyptus trees, ____ it feeds almost entirely on leaves.",
+      "options": ["and where", "which", "in that", "where"],
+      "answer": "D",
+      "explanation": "'Where' refers back to the place (eucalyptus trees) and introduces a complete clause. 'And where' has nothing to join, and 'which' cannot introduce a clause that already has a subject and an object."
+    },
+    {
+      "id": "S-12",
+      "stem": "Neither the early settlers nor the native population ____ the severity of the winter of 1880.",
+      "options": ["were expecting it", "expecting", "expected", "to expect"],
+      "answer": "C",
+      "explanation": "The sentence needs a main verb. 'Expected' is complete. Option A adds 'it', which repeats the object 'the severity'."
+    },
+    {
+      "id": "S-13",
+      "stem": "Volcanic soil is extremely fertile, ____ farmers often settle near active volcanoes.",
+      "options": ["because", "so", "despite", "for which"],
+      "answer": "B",
+      "explanation": "The second clause is a result of the first, so 'so' is correct. 'Because' would reverse the cause and effect."
+    },
+    {
+      "id": "S-14",
+      "stem": "Benjamin Franklin was a printer, a writer, a scientist, and ____.",
+      "options": ["a diplomat", "diplomatic", "he was a diplomat", "worked as a diplomat"],
+      "answer": "A",
+      "explanation": "Items in a list must be parallel. The list is made of nouns with 'a', so the last item must be 'a diplomat'."
+    },
+    {
+      "id": "S-15",
+      "stem": "Only after a bill has been approved by both houses of Congress ____ to the President for signature.",
+      "options": ["it is sent", "sending it", "is it sending", "is it sent"],
+      "answer": "D",
+      "explanation": "A sentence beginning with 'Only after…' requires inversion (auxiliary before subject). The bill is sent by someone, so it must be passive: 'is it sent'."
+    }
+  ],
+  "written": [
+    {
+      "id": "W-16",
+      "sentence": "Each of the [planet] in our solar system [travels] in an [elliptical] orbit [around] the Sun.",
+      "answer": "A",
+      "correctedSentence": "Each of the planets in our solar system travels in an elliptical orbit around the Sun.",
+      "explanation": "'Each of the' must be followed by a plural noun: 'each of the planets'. The verb stays singular ('travels') because the subject is 'each'."
+    },
+    {
+      "id": "W-17",
+      "sentence": "The giraffe [is] the [most tall] animal [in] the world, [reaching] heights of nearly six meters.",
+      "answer": "B",
+      "correctedSentence": "The giraffe is the tallest animal in the world, reaching heights of nearly six meters.",
+      "explanation": "'Tall' is a one-syllable adjective, so its superlative is 'tallest', not 'most tall'."
+    },
+    {
+      "id": "W-18",
+      "sentence": "Alexander Graham Bell [is best known] for [his] invention of the telephone, but he also [worked] [extensive] with deaf students.",
+      "answer": "D",
+      "correctedSentence": "Alexander Graham Bell is best known for his invention of the telephone, but he also worked extensively with deaf students.",
+      "explanation": "An adverb is needed to describe the verb 'worked': 'extensively', not the adjective 'extensive'."
+    },
+    {
+      "id": "W-19",
+      "sentence": "Mercury [is] the planet [closest] to the Sun, and [their] surface temperature can [exceed] 400 degrees Celsius.",
+      "answer": "C",
+      "correctedSentence": "Mercury is the planet closest to the Sun, and its surface temperature can exceed 400 degrees Celsius.",
+      "explanation": "The pronoun refers to Mercury, which is singular and not a person, so the correct possessive is 'its'."
+    },
+    {
+      "id": "W-20",
+      "sentence": "[Despite of] the cold climate, many [species] of plants [manage] to survive [in] the Arctic tundra.",
+      "answer": "A",
+      "correctedSentence": "Despite the cold climate, many species of plants manage to survive in the Arctic tundra.",
+      "explanation": "'Despite' is never followed by 'of'. Use 'despite' or 'in spite of'."
+    },
+    {
+      "id": "W-21",
+      "sentence": "The Rocky Mountains [stretch] [more as] 4,800 kilometers from Canada [to] New Mexico [in] the United States.",
+      "answer": "B",
+      "correctedSentence": "The Rocky Mountains stretch more than 4,800 kilometers from Canada to New Mexico in the United States.",
+      "explanation": "Comparisons with 'more' use 'than', not 'as': 'more than 4,800 kilometers'."
+    },
+    {
+      "id": "W-22",
+      "sentence": "Penguins are flightless birds, but they [are] [excellent] swimmers [that] can [diving] to great depths.",
+      "answer": "D",
+      "correctedSentence": "Penguins are flightless birds, but they are excellent swimmers that can dive to great depths.",
+      "explanation": "A modal verb such as 'can' is always followed by the base form of the verb: 'can dive'."
+    },
+    {
+      "id": "W-23",
+      "sentence": "Thomas Edison [held] more than one thousand patents, [including] those for the phonograph and [a] [improved] light bulb.",
+      "answer": "C",
+      "correctedSentence": "Thomas Edison held more than one thousand patents, including those for the phonograph and an improved light bulb.",
+      "explanation": "'Improved' begins with a vowel sound, so the article must be 'an', not 'a'."
+    },
+    {
+      "id": "W-24",
+      "sentence": "The [informations] collected by weather satellites [helps] scientists [predict] storms [more accurately].",
+      "answer": "A",
+      "correctedSentence": "The information collected by weather satellites helps scientists predict storms more accurately.",
+      "explanation": "'Information' is an uncountable noun and has no plural form. (The singular verb 'helps' is then correct.)"
+    },
+    {
+      "id": "W-25",
+      "sentence": "Bamboo is one of the [fastest-growing] plants on Earth; some species can [grows] nearly a meter [in] a [single] day.",
+      "answer": "B",
+      "correctedSentence": "Bamboo is one of the fastest-growing plants on Earth; some species can grow nearly a meter in a single day.",
+      "explanation": "After the modal 'can', the verb must be in its base form: 'can grow'."
+    },
+    {
+      "id": "W-26",
+      "sentence": "Coral reefs, which [cover] less than one percent of the ocean floor, [provide] a home [for] about a quarter of all marine [specie].",
+      "answer": "D",
+      "correctedSentence": "Coral reefs, which cover less than one percent of the ocean floor, provide a home for about a quarter of all marine species.",
+      "explanation": "The word is 'species' in both singular and plural. 'Specie' is a different word meaning coins."
+    },
+    {
+      "id": "W-27",
+      "sentence": "One of the [first] public libraries in the American colonies [was] [establish] [in] Boston.",
+      "answer": "C",
+      "correctedSentence": "One of the first public libraries in the American colonies was established in Boston.",
+      "explanation": "A passive verb is 'be' + past participle: 'was established'."
+    },
+    {
+      "id": "W-28",
+      "sentence": "Dolphins [communicates] with one another [using] a variety of clicks, whistles, [and] [other] sounds.",
+      "answer": "A",
+      "correctedSentence": "Dolphins communicate with one another using a variety of clicks, whistles, and other sounds.",
+      "explanation": "The subject 'dolphins' is plural, so the verb must be plural: 'communicate'."
+    },
+    {
+      "id": "W-29",
+      "sentence": "Although the Sahara is [known] for its sand dunes, [most] [from] the desert [is] covered by rocky plateaus.",
+      "answer": "C",
+      "correctedSentence": "Although the Sahara is known for its sand dunes, most of the desert is covered by rocky plateaus.",
+      "explanation": "To express a portion of something, use 'most of the…', not 'most from the…'."
+    },
+    {
+      "id": "W-30",
+      "sentence": "The novelist Mark Twain [worked] as a riverboat pilot [before] he [became] a [famously] writer.",
+      "answer": "D",
+      "correctedSentence": "The novelist Mark Twain worked as a riverboat pilot before he became a famous writer.",
+      "explanation": "A noun ('writer') is described by an adjective, so it should be 'famous', not the adverb 'famously'."
+    },
+    {
+      "id": "W-31",
+      "sentence": "Hummingbirds can fly [backward], a [skilled] that [few other] birds [possess].",
+      "answer": "B",
+      "correctedSentence": "Hummingbirds can fly backward, a skill that few other birds possess.",
+      "explanation": "After the article 'a', a noun is needed: 'a skill'. 'Skilled' is an adjective."
+    },
+    {
+      "id": "W-32",
+      "sentence": "[A] early computers were [so] large that they [filled] entire [rooms].",
+      "answer": "A",
+      "correctedSentence": "Early computers were so large that they filled entire rooms.",
+      "explanation": "'Computers' is plural, so it cannot follow the singular article 'a'. No article is needed for a general plural noun."
+    },
+    {
+      "id": "W-33",
+      "sentence": "Maple syrup [is made] by [boiling] the sap of sugar maple trees until most of the water [evaporate] [and] the syrup thickens.",
+      "answer": "C",
+      "correctedSentence": "Maple syrup is made by boiling the sap of sugar maple trees until most of the water evaporates and the syrup thickens.",
+      "explanation": "'Most of the water' is uncountable and takes a singular verb: 'evaporates'."
+    },
+    {
+      "id": "W-34",
+      "sentence": "The human heart beats about 100,000 times a day, [pumping] blood [through] [roughly] 100,000 kilometers of [vessel].",
+      "answer": "D",
+      "correctedSentence": "The human heart beats about 100,000 times a day, pumping blood through roughly 100,000 kilometers of vessels.",
+      "explanation": "'Vessel' is a countable noun and there are many of them, so the plural 'vessels' is required."
+    },
+    {
+      "id": "W-35",
+      "sentence": "Native to South America, the potato [was] [brought] to Europe [by] Spanish explorers in the [sixteen] century.",
+      "answer": "D",
+      "correctedSentence": "Native to South America, the potato was brought to Europe by Spanish explorers in the sixteenth century.",
+      "explanation": "Centuries are named with ordinal numbers: 'the sixteenth century'."
+    },
+    {
+      "id": "W-36",
+      "sentence": "Wind energy is [one of the] [cleaner] sources of electricity [because] it [produces] no air pollution.",
+      "answer": "B",
+      "correctedSentence": "Wind energy is one of the cleanest sources of electricity because it produces no air pollution.",
+      "explanation": "'One of the' is followed by a superlative: 'one of the cleanest sources'."
+    },
+    {
+      "id": "W-37",
+      "sentence": "Harriet Tubman [helped] [many] enslaved people escape to freedom and later [serve] as a scout [during] the Civil War.",
+      "answer": "C",
+      "correctedSentence": "Harriet Tubman helped many enslaved people escape to freedom and later served as a scout during the Civil War.",
+      "explanation": "The two verbs joined by 'and' must be parallel and in the past tense: 'helped… and later served'."
+    },
+    {
+      "id": "W-38",
+      "sentence": "[Scientist] believe that the Moon [was formed] [after] a large object [collided] with the early Earth.",
+      "answer": "A",
+      "correctedSentence": "Scientists believe that the Moon was formed after a large object collided with the early Earth.",
+      "explanation": "The verb 'believe' is plural, and a singular countable noun would need an article, so the subject must be the plural 'Scientists'."
+    },
+    {
+      "id": "W-39",
+      "sentence": "Earthquakes [occur] [when] rocks [beneath] the Earth's surface [sudden] shift.",
+      "answer": "D",
+      "correctedSentence": "Earthquakes occur when rocks beneath the Earth's surface suddenly shift.",
+      "explanation": "A verb ('shift') is described by an adverb, so 'suddenly' is required."
+    },
+    {
+      "id": "W-40",
+      "sentence": "The ancient city of Petra was [carved] [direct] [into] the [rose-colored] cliffs of southern Jordan.",
+      "answer": "B",
+      "correctedSentence": "The ancient city of Petra was carved directly into the rose-colored cliffs of southern Jordan.",
+      "explanation": "The word modifies the verb 'was carved', so the adverb 'directly' is needed."
+    }
+  ]
+}

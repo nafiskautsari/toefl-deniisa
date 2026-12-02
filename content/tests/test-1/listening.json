@@ -1,0 +1,595 @@
+{
+  "directions": {
+    "A": "Part A. In this part, you will hear short conversations between two people. After each conversation, you will hear a question about it. The conversations and questions will not be repeated. Choose the best answer from the four choices on your screen.",
+    "B": "Part B. In this part, you will hear longer conversations. After each conversation, you will hear several questions. The conversations and questions will not be repeated. Choose the best answer to each question.",
+    "C": "Part C. In this part, you will hear several talks. After each talk, you will hear some questions. The talks and questions will not be repeated. Choose the best answer to each question."
+  },
+  "groups": [
+    {
+      "id": "LA-01", "part": "A",
+      "script": [
+        { "speaker": "man", "text": "I can't believe how long this line at the bookstore is." },
+        { "speaker": "woman", "text": "You should have ordered your textbooks online, like I did." }
+      ],
+      "questions": [{
+        "id": "L-01", "spokenQuestion": "What does the woman mean?",
+        "options": ["The bookstore is closed.", "The man should have bought his books online.", "She is waiting in the same line.", "Online books are more expensive."],
+        "answer": "B",
+        "explanation": "'You should have ordered…' is advice about the past: the man would have avoided the line by buying online."
+      }]
+    },
+    {
+      "id": "LA-02", "part": "A",
+      "script": [
+        { "speaker": "woman", "text": "Have you finished the lab report for chemistry yet?" },
+        { "speaker": "man", "text": "I'm still working on it. I'll be lucky if I'm done by Friday." }
+      ],
+      "questions": [{
+        "id": "L-02", "spokenQuestion": "What does the man mean?",
+        "options": ["He finished the report early.", "He does not have to write a report.", "He is lucky to be in the class.", "He may not finish the report before Friday."],
+        "answer": "D",
+        "explanation": "'I'll be lucky if I'm done by Friday' means finishing by Friday will be difficult."
+      }]
+    },
+    {
+      "id": "LA-03", "part": "A",
+      "script": [
+        { "speaker": "man", "text": "Would you mind if I opened the window?" },
+        { "speaker": "woman", "text": "Not at all. It's really stuffy in here." }
+      ],
+      "questions": [{
+        "id": "L-03", "spokenQuestion": "What does the woman mean?",
+        "options": ["The man may open the window.", "She does not like cold air.", "The window is already open.", "She wants to leave the room."],
+        "answer": "A",
+        "explanation": "'Would you mind…?' — 'Not at all' means she does not mind, so he may open it. 'Stuffy' means the air is warm and stale."
+      }]
+    },
+    {
+      "id": "LA-04", "part": "A",
+      "script": [
+        { "speaker": "woman", "text": "I heard Professor Lee's history class is really difficult." },
+        { "speaker": "man", "text": "It is, but you learn a lot from her." }
+      ],
+      "questions": [{
+        "id": "L-04", "spokenQuestion": "What does the man imply?",
+        "options": ["He dropped Professor Lee's class.", "Professor Lee's class is easy.", "The class is worth taking even though it is hard.", "He has never taken a history class."],
+        "answer": "C",
+        "explanation": "He agrees it is difficult ('It is'), but 'you learn a lot' suggests the class is worth it."
+      }]
+    },
+    {
+      "id": "LA-05", "part": "A",
+      "script": [
+        { "speaker": "man", "text": "Do you want to go to the movies tonight?" },
+        { "speaker": "woman", "text": "I'd love to, but I have to study for tomorrow's exam." }
+      ],
+      "questions": [{
+        "id": "L-05", "spokenQuestion": "What will the woman probably do tonight?",
+        "options": ["Go to the movies", "Take an exam", "Study", "Meet the man later"],
+        "answer": "C",
+        "explanation": "'I'd love to, but…' politely refuses. She will study tonight; the exam is tomorrow."
+      }]
+    },
+    {
+      "id": "LA-06", "part": "A",
+      "script": [
+        { "speaker": "woman", "text": "This coffee is so hot I can't even drink it." },
+        { "speaker": "man", "text": "Why don't you add a little ice?" }
+      ],
+      "questions": [{
+        "id": "L-06", "spokenQuestion": "What does the man suggest?",
+        "options": ["Ordering a different drink", "Cooling the coffee with ice", "Waiting for the coffee to cool", "Drinking the coffee quickly"],
+        "answer": "B",
+        "explanation": "'Why don't you…?' introduces a suggestion: add ice to cool the coffee."
+      }]
+    },
+    {
+      "id": "LA-07", "part": "A",
+      "script": [
+        { "speaker": "man", "text": "Excuse me, is this seat taken?" },
+        { "speaker": "woman", "text": "Sorry, I'm saving it for a friend." }
+      ],
+      "questions": [{
+        "id": "L-07", "spokenQuestion": "What does the woman mean?",
+        "options": ["The seat is broken.", "She is leaving soon.", "The man can sit there.", "Someone else is going to sit there."],
+        "answer": "D",
+        "explanation": "'Saving it for a friend' means she is keeping the seat for another person."
+      }]
+    },
+    {
+      "id": "LA-08", "part": "A",
+      "script": [
+        { "speaker": "woman", "text": "Did you get the email about the meeting being moved?" },
+        { "speaker": "man", "text": "No, I didn't. When is it now?" }
+      ],
+      "questions": [{
+        "id": "L-08", "spokenQuestion": "What does the man want to know?",
+        "options": ["Who sent the email", "The new time of the meeting", "Where the meeting will be held", "Why the meeting was canceled"],
+        "answer": "B",
+        "explanation": "'When is it now?' asks for the new time of the meeting. It was moved, not canceled."
+      }]
+    },
+    {
+      "id": "LA-09", "part": "A",
+      "script": [
+        { "speaker": "man", "text": "I've been trying to reach Sarah all day, but she isn't answering her phone." },
+        { "speaker": "woman", "text": "She's at a conference in Chicago until Thursday." }
+      ],
+      "questions": [{
+        "id": "L-09", "spokenQuestion": "What does the woman imply?",
+        "options": ["Sarah may be too busy to answer.", "Sarah lost her phone.", "Sarah is in the next room.", "Sarah does not want to talk to the man."],
+        "answer": "A",
+        "explanation": "The woman explains why Sarah is not answering: she is busy at a conference."
+      }]
+    },
+    {
+      "id": "LA-10", "part": "A",
+      "script": [
+        { "speaker": "woman", "text": "That was the best concert I've been to in years!" },
+        { "speaker": "man", "text": "You can say that again." }
+      ],
+      "questions": [{
+        "id": "L-10", "spokenQuestion": "What does the man mean?",
+        "options": ["He did not hear the woman.", "He completely agrees with the woman.", "He wants to go to another concert.", "He did not attend the concert."],
+        "answer": "B",
+        "explanation": "'You can say that again' is an idiom meaning 'I completely agree'."
+      }]
+    },
+    {
+      "id": "LA-11", "part": "A",
+      "script": [
+        { "speaker": "man", "text": "Should I bring anything to the party on Saturday?" },
+        { "speaker": "woman", "text": "Just yourself!" }
+      ],
+      "questions": [{
+        "id": "L-11", "spokenQuestion": "What does the woman mean?",
+        "options": ["The man does not need to bring anything.", "The party has been canceled.", "The man should come alone.", "She wants the man to bring food."],
+        "answer": "A",
+        "explanation": "'Just yourself' means 'only you need to come' — he does not need to bring anything. It does not mean he must come alone."
+      }]
+    },
+    {
+      "id": "LA-12", "part": "A",
+      "script": [
+        { "speaker": "woman", "text": "I can't find my keys anywhere." },
+        { "speaker": "man", "text": "Have you checked the pocket of your coat?" }
+      ],
+      "questions": [{
+        "id": "L-12", "spokenQuestion": "What does the man suggest?",
+        "options": ["Calling a locksmith", "Asking a friend for help", "Looking in her coat pocket", "Buying new keys"],
+        "answer": "C",
+        "explanation": "His question is a suggestion to look in her coat pocket."
+      }]
+    },
+    {
+      "id": "LA-13", "part": "A",
+      "script": [
+        { "speaker": "man", "text": "The library closes at nine tonight, right?" },
+        { "speaker": "woman", "text": "Actually, it's open until midnight during finals week." }
+      ],
+      "questions": [{
+        "id": "L-13", "spokenQuestion": "What does the woman say about the library?",
+        "options": ["It is closed for finals.", "It closes at nine tonight.", "It is open all night.", "It is open later than usual this week."],
+        "answer": "D",
+        "explanation": "During finals week it stays open until midnight, later than its usual closing time."
+      }]
+    },
+    {
+      "id": "LA-14", "part": "A",
+      "script": [
+        { "speaker": "woman", "text": "Are you going to apply for the summer internship?" },
+        { "speaker": "man", "text": "I would if I didn't already have a job lined up." }
+      ],
+      "questions": [{
+        "id": "L-14", "spokenQuestion": "What does the man mean?",
+        "options": ["He is not going to apply.", "He has already applied.", "He is looking for a job.", "He did not know about the internship."],
+        "answer": "A",
+        "explanation": "'I would if I didn't already have a job' is a hypothetical: because he already has a job, he will not apply."
+      }]
+    },
+    {
+      "id": "LA-15", "part": "A",
+      "script": [
+        { "speaker": "man", "text": "My roommate plays loud music every single night." },
+        { "speaker": "woman", "text": "Have you tried talking to him about it?" }
+      ],
+      "questions": [{
+        "id": "L-15", "spokenQuestion": "What does the woman suggest?",
+        "options": ["Finding a new roommate", "Playing music too", "Discussing the problem with his roommate", "Complaining to the landlord"],
+        "answer": "C",
+        "explanation": "'Have you tried talking to him?' suggests discussing the problem directly with the roommate."
+      }]
+    },
+    {
+      "id": "LA-16", "part": "A",
+      "script": [
+        { "speaker": "woman", "text": "How did your presentation go?" },
+        { "speaker": "man", "text": "Better than I expected. Nobody fell asleep!" }
+      ],
+      "questions": [{
+        "id": "L-16", "spokenQuestion": "What does the man imply?",
+        "options": ["His presentation was boring.", "He was worried before the presentation.", "He fell asleep during class.", "Nobody came to his presentation."],
+        "answer": "B",
+        "explanation": "'Better than I expected' implies he had expected it to go badly — he was worried beforehand."
+      }]
+    },
+    {
+      "id": "LA-17", "part": "A",
+      "script": [
+        { "speaker": "man", "text": "I'm going to the post office. Do you need anything?" },
+        { "speaker": "woman", "text": "Could you pick up some stamps for me?" }
+      ],
+      "questions": [{
+        "id": "L-17", "spokenQuestion": "What does the woman want the man to do?",
+        "options": ["Mail a package for her", "Go with her to the post office", "Pick her up later", "Buy some stamps"],
+        "answer": "D",
+        "explanation": "To 'pick up' something here means to buy or get it: she wants him to buy stamps."
+      }]
+    },
+    {
+      "id": "LA-18", "part": "A",
+      "script": [
+        { "speaker": "woman", "text": "Professor Smith's office hours are on Tuesday, aren't they?" },
+        { "speaker": "man", "text": "They used to be, but she changed them to Wednesday." }
+      ],
+      "questions": [{
+        "id": "L-18", "spokenQuestion": "What does the man say about the office hours?",
+        "options": ["They are now on Wednesday.", "They are still on Tuesday.", "They were canceled.", "They are by appointment only."],
+        "answer": "A",
+        "explanation": "'They used to be' on Tuesday, but now they are on Wednesday."
+      }]
+    },
+    {
+      "id": "LA-19", "part": "A",
+      "script": [
+        { "speaker": "man", "text": "This printer is out of paper again." },
+        { "speaker": "woman", "text": "There's a box of paper in the supply closet." }
+      ],
+      "questions": [{
+        "id": "L-19", "spokenQuestion": "What does the woman imply?",
+        "options": ["The printer is broken.", "She will buy more paper.", "The man can get paper from the closet.", "The supply closet is locked."],
+        "answer": "C",
+        "explanation": "By telling him where the paper is, she implies he can get more from the supply closet."
+      }]
+    },
+    {
+      "id": "LA-20", "part": "A",
+      "script": [
+        { "speaker": "woman", "text": "I'm thinking of taking five classes next semester." },
+        { "speaker": "man", "text": "Are you sure? That's a heavy load with your part-time job." }
+      ],
+      "questions": [{
+        "id": "L-20", "spokenQuestion": "What does the man imply?",
+        "options": ["Five classes may be too much for the woman.", "The woman should quit her job.", "He is taking five classes too.", "The classes will be easy."],
+        "answer": "A",
+        "explanation": "'Are you sure?' and 'a heavy load' show he thinks five classes plus a job may be too much."
+      }]
+    },
+    {
+      "id": "LA-21", "part": "A",
+      "script": [
+        { "speaker": "man", "text": "Did you enjoy the book I lent you?" },
+        { "speaker": "woman", "text": "I couldn't put it down." }
+      ],
+      "questions": [{
+        "id": "L-21", "spokenQuestion": "What does the woman mean?",
+        "options": ["She lost the book.", "The book was too heavy.", "She has not started reading it.", "She found the book very interesting."],
+        "answer": "D",
+        "explanation": "'I couldn't put it down' is an idiom meaning the book was so interesting she could not stop reading."
+      }]
+    },
+    {
+      "id": "LA-22", "part": "A",
+      "script": [
+        { "speaker": "woman", "text": "The bus is late again." },
+        { "speaker": "man", "text": "It's usually late when it rains." }
+      ],
+      "questions": [{
+        "id": "L-22", "spokenQuestion": "What does the man imply?",
+        "options": ["They should walk instead.", "It will stop raining soon.", "The bus is never late.", "Rain often delays the bus."],
+        "answer": "D",
+        "explanation": "He explains the delay: the bus is usually late in rainy weather."
+      }]
+    },
+    {
+      "id": "LA-23", "part": "A",
+      "script": [
+        { "speaker": "man", "text": "I failed my driving test again." },
+        { "speaker": "woman", "text": "Don't give up. Third time's the charm!" }
+      ],
+      "questions": [{
+        "id": "L-23", "spokenQuestion": "What does the woman mean?",
+        "options": ["The man should try again.", "The man should stop driving.", "She failed the test three times.", "The test is too difficult."],
+        "answer": "A",
+        "explanation": "'Third time's the charm' means the third try will succeed — she encourages him to try again."
+      }]
+    },
+    {
+      "id": "LA-24", "part": "A",
+      "script": [
+        { "speaker": "woman", "text": "Is it going to be expensive to fix my car?" },
+        { "speaker": "man", "text": "Not as expensive as buying a new one." }
+      ],
+      "questions": [{
+        "id": "L-24", "spokenQuestion": "What does the man imply?",
+        "options": ["The car cannot be fixed.", "The repair will be free.", "Repairing the car will cost less than replacing it.", "The woman should buy a new car."],
+        "answer": "C",
+        "explanation": "He compares the two costs: fixing it is cheaper than buying a new car."
+      }]
+    },
+    {
+      "id": "LA-25", "part": "A",
+      "script": [
+        { "speaker": "man", "text": "Could you help me move some boxes this weekend?" },
+        { "speaker": "woman", "text": "I wish I could, but I'm going out of town." }
+      ],
+      "questions": [{
+        "id": "L-25", "spokenQuestion": "What does the woman mean?",
+        "options": ["She cannot help the man.", "She will help him on Sunday.", "She is moving too.", "She needs some boxes."],
+        "answer": "A",
+        "explanation": "'I wish I could, but…' is a polite refusal: she will be away and cannot help."
+      }]
+    },
+    {
+      "id": "LA-26", "part": "A",
+      "script": [
+        { "speaker": "woman", "text": "The cafeteria food has really improved this year." },
+        { "speaker": "man", "text": "Has it? I haven't eaten there since last spring." }
+      ],
+      "questions": [{
+        "id": "L-26", "spokenQuestion": "What can be inferred about the man?",
+        "options": ["He works in the cafeteria.", "He thinks the food is worse.", "He eats in the cafeteria every day.", "He has not noticed any change in the food."],
+        "answer": "D",
+        "explanation": "He has not eaten there since last spring, so he could not have noticed the improvement."
+      }]
+    },
+    {
+      "id": "LA-27", "part": "A",
+      "script": [
+        { "speaker": "man", "text": "Are you ready for the biology quiz?" },
+        { "speaker": "woman", "text": "What quiz? I thought it was next week!" }
+      ],
+      "questions": [{
+        "id": "L-27", "spokenQuestion": "What can be inferred about the woman?",
+        "options": ["She has already taken the quiz.", "She is not prepared for the quiz.", "She is not in the biology class.", "She wrote the quiz herself."],
+        "answer": "B",
+        "explanation": "She thought the quiz was next week, so she has not prepared for it."
+      }]
+    },
+    {
+      "id": "LA-28", "part": "A",
+      "script": [
+        { "speaker": "woman", "text": "Let's take a taxi to the airport." },
+        { "speaker": "man", "text": "The train is cheaper, and it goes right there." }
+      ],
+      "questions": [{
+        "id": "L-28", "spokenQuestion": "What does the man suggest?",
+        "options": ["Driving to the airport", "Taking a taxi", "Taking the train", "Leaving later"],
+        "answer": "C",
+        "explanation": "He gives reasons for the train — it is cheaper and goes directly to the airport."
+      }]
+    },
+    {
+      "id": "LA-29", "part": "A",
+      "script": [
+        { "speaker": "man", "text": "I heard you got the scholarship. Congratulations!" },
+        { "speaker": "woman", "text": "Thanks, but I haven't heard anything official yet." }
+      ],
+      "questions": [{
+        "id": "L-29", "spokenQuestion": "What does the woman mean?",
+        "options": ["She did not apply for the scholarship.", "She is not sure she has received the scholarship.", "She turned down the scholarship.", "She is upset with the man."],
+        "answer": "B",
+        "explanation": "Nothing is official yet, so she does not know for certain that she has won it."
+      }]
+    },
+    {
+      "id": "LA-30", "part": "A",
+      "script": [
+        { "speaker": "woman", "text": "Can you believe it's already December?" },
+        { "speaker": "man", "text": "I know. This semester went by so fast." }
+      ],
+      "questions": [{
+        "id": "L-30", "spokenQuestion": "What do the speakers mean?",
+        "options": ["They are tired of the semester.", "December is their favorite month.", "The semester seemed to pass quickly.", "They have a lot of work to do."],
+        "answer": "C",
+        "explanation": "Both are surprised by how quickly the semester has passed."
+      }]
+    },
+
+    {
+      "id": "LB-1", "part": "B",
+      "intro": "Questions 31 through 34. Listen to a conversation between two students.",
+      "script": [
+        { "speaker": "woman", "text": "Hi, Tom. You look exhausted. Is everything all right?" },
+        { "speaker": "man", "text": "Not really. I've been staying up late every night working on my research paper for economics. It's due on Monday, and I've barely started writing." },
+        { "speaker": "woman", "text": "Oh no. What's it about?" },
+        { "speaker": "man", "text": "It's about how small farms in the Midwest are affected by rising fuel prices. I've collected a lot of data, but I don't know how to organize it all." },
+        { "speaker": "woman", "text": "Have you thought about going to the Writing Center? I went there last semester when I was struggling with my sociology paper. The tutors helped me make an outline, and after that the writing was much easier." },
+        { "speaker": "man", "text": "Really? I didn't know the Writing Center helped with that kind of thing. I thought they only checked grammar." },
+        { "speaker": "woman", "text": "No, they help with everything: planning, organizing, even finding sources. But you should make an appointment soon. They get really busy near the end of the semester." },
+        { "speaker": "man", "text": "Do you know if they're open on weekends?" },
+        { "speaker": "woman", "text": "I think they're open on Saturday mornings. You can book a session on their website." },
+        { "speaker": "man", "text": "Great. I'll do that as soon as I get home. Thanks, Linda." }
+      ],
+      "questions": [
+        {
+          "id": "L-31", "spokenQuestion": "What is the man's problem?",
+          "options": ["He lost his research data.", "He is having trouble organizing his research paper.", "He missed an economics exam.", "He cannot think of a topic for his paper."],
+          "answer": "B",
+          "explanation": "He says he has collected a lot of data but doesn't know how to organize it, and the paper is due Monday."
+        },
+        {
+          "id": "L-32", "spokenQuestion": "What is the man's paper about?",
+          "options": ["The history of farming in the Midwest", "The cost of attending college", "Problems in sociology research", "The effect of fuel prices on small farms"],
+          "answer": "D",
+          "explanation": "The paper is about 'how small farms in the Midwest are affected by rising fuel prices'."
+        },
+        {
+          "id": "L-33", "spokenQuestion": "What did the man believe about the Writing Center?",
+          "options": ["It only corrected grammar.", "It was closed on weekends.", "It was only for sociology students.", "It charged students for its services."],
+          "answer": "A",
+          "explanation": "He says, 'I thought they only checked grammar.'"
+        },
+        {
+          "id": "L-34", "spokenQuestion": "What does the woman advise the man to do?",
+          "options": ["Ask his professor for more time", "Choose a different topic", "Make an appointment soon", "Work on the paper with her"],
+          "answer": "C",
+          "explanation": "She says, 'You should make an appointment soon. They get really busy near the end of the semester.'"
+        }
+      ]
+    },
+    {
+      "id": "LB-2", "part": "B",
+      "intro": "Questions 35 through 38. Listen to a conversation between a student and a librarian.",
+      "script": [
+        { "speaker": "man", "text": "Excuse me. I'm looking for a book called The Ancient Maya, but it isn't on the shelf where the catalog says it should be." },
+        { "speaker": "woman", "text": "Let me check the system for you. Hmm, it looks like that book was checked out last week. It's due back on the fifteenth." },
+        { "speaker": "man", "text": "Oh no. I need it for a presentation next Wednesday. That's before the fifteenth." },
+        { "speaker": "woman", "text": "Well, you have a couple of options. You could place a recall request. The person who has the book would then have to return it within five days." },
+        { "speaker": "man", "text": "Five days. That might be just enough time. Is there anything else I could do?" },
+        { "speaker": "woman", "text": "Actually, yes. We have an electronic version of the same book. You can read it online with your student account, although you can't download it." },
+        { "speaker": "man", "text": "That would be perfect. I really only need two chapters. How do I get to it?" },
+        { "speaker": "woman", "text": "Just go to the library homepage, click on E-books, and type in the title. You'll need to log in with your student ID number." },
+        { "speaker": "man", "text": "Thank you so much. You've saved my presentation." }
+      ],
+      "questions": [
+        {
+          "id": "L-35", "spokenQuestion": "Why does the man speak to the librarian?",
+          "options": ["He needs help giving a presentation.", "He wants to return a book.", "He cannot find a book he needs.", "He wants to pay a library fine."],
+          "answer": "C",
+          "explanation": "The book is not on the shelf where the catalog says it should be."
+        },
+        {
+          "id": "L-36", "spokenQuestion": "When is the book due back at the library?",
+          "options": ["On the fifteenth", "Next Wednesday", "In five days", "Today"],
+          "answer": "A",
+          "explanation": "The librarian says, 'It's due back on the fifteenth.' Next Wednesday is the date of his presentation."
+        },
+        {
+          "id": "L-37", "spokenQuestion": "What is one limitation of the electronic version of the book?",
+          "options": ["It is missing two chapters.", "It cannot be downloaded.", "It costs extra to use.", "It can only be read inside the library."],
+          "answer": "B",
+          "explanation": "'You can read it online with your student account, although you can't download it.'"
+        },
+        {
+          "id": "L-38", "spokenQuestion": "What will the man probably do next?",
+          "options": ["Wait until the fifteenth", "Choose a different topic", "Place a recall request", "Read the book online"],
+          "answer": "D",
+          "explanation": "He says the electronic version 'would be perfect' and asks how to access it."
+        }
+      ]
+    },
+
+    {
+      "id": "LC-1", "part": "C",
+      "intro": "Questions 39 through 42. Listen to a talk given by a tour guide.",
+      "script": [
+        { "speaker": "man", "text": "Good morning, everyone, and welcome to Redwood National Park. My name is Daniel, and I'll be your guide for this morning's walk." },
+        { "speaker": "man", "text": "The trees you see around you are coast redwoods, the tallest trees on Earth. Some of them are more than one hundred meters tall, and many are over one thousand years old." },
+        { "speaker": "man", "text": "You might be surprised to learn that these giants have very shallow roots, usually only two or three meters deep. To stay upright, the roots spread out widely and grow together with the roots of neighboring trees. In a sense, the trees hold each other up." },
+        { "speaker": "man", "text": "Redwoods also have very thick bark, sometimes thirty centimeters thick. The bark contains very little resin, the sticky substance that burns easily in many other trees. That's why redwoods can survive forest fires that would kill other species." },
+        { "speaker": "man", "text": "Our walk today is about three kilometers long and will take roughly two hours. Please stay on the marked trail. The soil around the trees is soft, and walking on it can damage their roots. All right, if everyone is ready, let's begin." }
+      ],
+      "questions": [
+        {
+          "id": "L-39", "spokenQuestion": "Who is the speaker?",
+          "options": ["A biology professor", "A park tour guide", "A firefighter", "A university student"],
+          "answer": "B",
+          "explanation": "He welcomes everyone to the park and says, 'I'll be your guide for this morning's walk.'"
+        },
+        {
+          "id": "L-40", "spokenQuestion": "According to the speaker, how do redwoods stay upright?",
+          "options": ["Their roots reach very deep underground.", "Their bark is very heavy.", "They grow only in soft soil.", "Their roots connect with the roots of nearby trees."],
+          "answer": "D",
+          "explanation": "The roots are shallow, so they spread out and grow together with neighboring trees' roots — 'the trees hold each other up'."
+        },
+        {
+          "id": "L-41", "spokenQuestion": "Why can redwoods survive forest fires?",
+          "options": ["Their bark contains very little resin.", "They grow near the ocean.", "Their roots are shallow.", "They are taller than the flames."],
+          "answer": "A",
+          "explanation": "Their thick bark has very little resin, the substance that burns easily in other trees."
+        },
+        {
+          "id": "L-42", "spokenQuestion": "Why does the speaker ask the visitors to stay on the trail?",
+          "options": ["So they do not get lost", "So they finish the walk in two hours", "So they do not damage the trees' roots", "So they avoid wild animals"],
+          "answer": "C",
+          "explanation": "'The soil around the trees is soft, and walking on it can damage their roots.'"
+        }
+      ]
+    },
+    {
+      "id": "LC-2", "part": "C",
+      "intro": "Questions 43 through 46. Listen to part of a lecture in an astronomy class.",
+      "script": [
+        { "speaker": "woman", "text": "Today I want to talk about a question that caused a lot of debate not so long ago: what exactly is a planet?" },
+        { "speaker": "woman", "text": "For most of the twentieth century, students learned that there were nine planets, with Pluto the smallest and the farthest from the Sun. Pluto was discovered in 1930 by an American astronomer named Clyde Tombaugh." },
+        { "speaker": "woman", "text": "But beginning in the 1990s, astronomers found many other icy objects in the same region beyond Neptune, an area called the Kuiper Belt. In 2005, they discovered one, later named Eris, that seemed to be about the same size as Pluto. This raised a problem. If Pluto was a planet, shouldn't Eris be one too? And what about all the others that might be found?" },
+        { "speaker": "woman", "text": "In 2006, the International Astronomical Union agreed on a definition. To be a planet, an object must orbit the Sun, it must be large enough for its own gravity to make it round, and it must have cleared other objects out of its orbital path. Pluto meets the first two conditions, but not the third, because it shares its region with many other Kuiper Belt objects." },
+        { "speaker": "woman", "text": "So Pluto was reclassified as a dwarf planet. Not everyone agreed with the decision, and some scientists still argue that the definition is too narrow. For our next class, please read chapter seven, which discusses the other dwarf planets." }
+      ],
+      "questions": [
+        {
+          "id": "L-43", "spokenQuestion": "What is the main topic of the lecture?",
+          "options": ["How Clyde Tombaugh discovered Pluto", "Why Pluto is no longer considered a planet", "The size of the Kuiper Belt", "How planets are formed"],
+          "answer": "B",
+          "explanation": "The lecture explains the debate over what a planet is and why Pluto was reclassified as a dwarf planet."
+        },
+        {
+          "id": "L-44", "spokenQuestion": "What discovery made astronomers question Pluto's status?",
+          "options": ["Learning that Pluto is not round", "Finding another object about the same size as Pluto", "Discovering a new planet near Mars", "Measuring Pluto's orbit more accurately"],
+          "answer": "B",
+          "explanation": "The discovery of Eris, 'about the same size as Pluto', raised the question of whether Eris should also be a planet."
+        },
+        {
+          "id": "L-45", "spokenQuestion": "Which requirement for being a planet does Pluto not meet?",
+          "options": ["It must orbit the Sun.", "It must be round.", "It must be larger than Earth's moon.", "It must have cleared its orbital path."],
+          "answer": "D",
+          "explanation": "Pluto meets the first two conditions but has not cleared its path, because it shares its region with other Kuiper Belt objects."
+        },
+        {
+          "id": "L-46", "spokenQuestion": "What does the professor ask the students to do?",
+          "options": ["Write a report on Pluto", "Read a chapter about dwarf planets", "Observe the night sky", "Prepare for a test"],
+          "answer": "B",
+          "explanation": "'Please read chapter seven, which discusses the other dwarf planets.'"
+        }
+      ]
+    },
+    {
+      "id": "LC-3", "part": "C",
+      "intro": "Questions 47 through 50. Listen to part of a talk in a psychology class.",
+      "script": [
+        { "speaker": "man", "text": "Good afternoon. Since many of you are preparing for midterm exams, I thought today's topic might be especially useful: how to study more effectively." },
+        { "speaker": "man", "text": "More than a century ago, a German psychologist named Hermann Ebbinghaus conducted experiments on his own memory. He memorized lists of nonsense syllables and then tested himself at different intervals. He found that people forget new information very quickly, much of it within the first day, unless they review it." },
+        { "speaker": "man", "text": "Ebbinghaus also discovered something now called the spacing effect. Information is remembered much better when study sessions are spread out over several days than when they are crammed into one long session. In other words, studying for one hour a day for five days is more effective than studying for five hours the night before a test." },
+        { "speaker": "man", "text": "Later research added another finding: testing yourself is one of the best ways to learn. When you try to recall information without looking at your notes, you strengthen your memory of it far more than by simply rereading." },
+        { "speaker": "man", "text": "So my advice is simple. Start reviewing early, study a little every day, and use practice questions instead of just reading your notes again." }
+      ],
+      "questions": [
+        {
+          "id": "L-47", "spokenQuestion": "What is the talk mainly about?",
+          "options": ["The life of Hermann Ebbinghaus", "Why students feel nervous before exams", "How sleep affects memory", "Research on effective ways to study"],
+          "answer": "D",
+          "explanation": "The speaker introduces the topic as 'how to study more effectively' and describes research supporting his advice."
+        },
+        {
+          "id": "L-48", "spokenQuestion": "What did Ebbinghaus use in his experiments?",
+          "options": ["Lists of nonsense syllables", "Groups of university students", "Words from foreign languages", "Practice exam questions"],
+          "answer": "A",
+          "explanation": "'He memorized lists of nonsense syllables and then tested himself.'"
+        },
+        {
+          "id": "L-49", "spokenQuestion": "According to the speaker, what is the spacing effect?",
+          "options": ["Forgetting information within one day", "Studying better in a large, quiet room", "Remembering more when study sessions are spread over several days", "Learning faster with a study partner"],
+          "answer": "C",
+          "explanation": "Information is remembered better 'when study sessions are spread out over several days'."
+        },
+        {
+          "id": "L-50", "spokenQuestion": "What does the speaker recommend?",
+          "options": ["Studying for five hours the night before a test", "Rereading notes many times", "Studying only on weekends", "Reviewing a little every day using practice questions"],
+          "answer": "D",
+          "explanation": "His advice: 'Start reviewing early, study a little every day, and use practice questions.'"
+        }
+      ]
+    }
+  ]
+}

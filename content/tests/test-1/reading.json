@@ -1,0 +1,415 @@
+{
+  "directions": "In this section you will read five passages. Each passage is followed by ten questions. Choose the best answer to each question based on what is stated or implied in the passage.",
+  "passages": [
+    {
+      "id": "R-1",
+      "title": "The Monarch Butterfly Migration",
+      "paragraphs": [
+        "Each autumn, millions of monarch butterflies leave their summer breeding grounds in the northern United States and southern Canada and travel as far as 4,500 kilometers to a small group of mountain forests in central Mexico. This journey is remarkable not only for its length but also for the fact that no individual butterfly makes the round trip. The monarchs that fly south in the fall are the great-grandchildren of those that left Mexico the previous spring.",
+        "The migrating generation differs from the summer generations in several important ways. Summer monarchs live for only two to six weeks, during which they mate and lay eggs. The autumn generation, by contrast, enters a state of reproductive dormancy, which allows it to survive for as long as eight or nine months. Instead of using their energy to reproduce, these butterflies store fat, which fuels both the long flight and the winter that follows.",
+        "How monarchs find a destination they have never seen has long puzzled scientists. Research suggests that the butterflies rely on a \"sun compass.\" Specialized cells in their antennae act as a clock, allowing them to adjust their direction as the sun moves across the sky during the day. On cloudy days, monarchs may also sense the Earth's magnetic field, although this ability is less well understood.",
+        "Once they arrive in Mexico, the butterflies cluster by the thousands on fir trees, covering the branches so densely that the trees appear orange. The cool, humid climate of the mountains slows their metabolism, helping them conserve their stored fat until spring. In recent decades, however, the number of monarchs reaching these forests has declined sharply. Scientists point to the loss of milkweed, the only plant on which monarchs lay their eggs, as well as logging in the wintering forests and increasingly unpredictable weather."
+      ],
+      "questions": [
+        {
+          "id": "R-1-01",
+          "stem": "What is the passage mainly about?",
+          "options": ["Why monarch populations are increasing", "The life cycle of summer butterflies", "The long-distance migration of monarch butterflies", "The forests of central Mexico"],
+          "answer": "C",
+          "explanation": "Every paragraph deals with the monarchs' journey to Mexico: who makes it, how they survive it, how they navigate and what happens at the destination."
+        },
+        {
+          "id": "R-1-02",
+          "stem": "According to paragraph 1, what is unusual about the monarch migration?",
+          "options": ["It is the longest migration of any insect.", "No single butterfly completes the entire round trip.", "The butterflies travel only at night.", "It takes place only every few years."],
+          "answer": "B",
+          "explanation": "Paragraph 1 says the journey is remarkable because 'no individual butterfly makes the round trip'."
+        },
+        {
+          "id": "R-1-03",
+          "stem": "The word \"remarkable\" in paragraph 1 is closest in meaning to",
+          "options": ["extraordinary", "dangerous", "typical", "recent"],
+          "answer": "A",
+          "explanation": "Something 'remarkable' is worth noticing because it is unusual — 'extraordinary'."
+        },
+        {
+          "id": "R-1-04",
+          "stem": "According to paragraph 2, how long can butterflies of the migrating generation live?",
+          "options": ["About two weeks", "About six weeks", "About three months", "Up to nine months"],
+          "answer": "D",
+          "explanation": "The autumn generation can 'survive for as long as eight or nine months'. Two to six weeks is the lifespan of summer monarchs."
+        },
+        {
+          "id": "R-1-05",
+          "stem": "The word \"which\" in the last sentence of paragraph 2 refers to",
+          "options": ["energy", "fat", "the long flight", "winter"],
+          "answer": "B",
+          "explanation": "'These butterflies store fat, which fuels both the long flight and the winter' — it is the fat that provides fuel."
+        },
+        {
+          "id": "R-1-06",
+          "stem": "It can be inferred from paragraph 2 that summer monarchs",
+          "options": ["do not store much fat", "migrate to Mexico", "live longer than migrating monarchs", "do not lay eggs"],
+          "answer": "A",
+          "explanation": "The migrating generation stores fat 'instead of using their energy to reproduce', which implies that summer monarchs, who do reproduce, do not build up large fat reserves."
+        },
+        {
+          "id": "R-1-07",
+          "stem": "According to paragraph 3, the butterflies' \"sun compass\" depends on",
+          "options": ["the Earth's magnetic field", "cells in the antennae that keep track of time", "the position of the moon", "landmarks such as mountains"],
+          "answer": "B",
+          "explanation": "'Specialized cells in their antennae act as a clock', allowing them to adjust direction as the sun moves. The magnetic field is a separate ability used on cloudy days."
+        },
+        {
+          "id": "R-1-08",
+          "stem": "The word \"conserve\" in paragraph 4 is closest in meaning to",
+          "options": ["burn", "replace", "save", "share"],
+          "answer": "C",
+          "explanation": "A slower metabolism helps the butterflies 'conserve', or save, their stored fat until spring."
+        },
+        {
+          "id": "R-1-09",
+          "stem": "All of the following are mentioned as causes of the decline in monarch numbers EXCEPT",
+          "options": ["the loss of milkweed", "logging in the wintering forests", "unpredictable weather", "predators in Mexico"],
+          "answer": "D",
+          "explanation": "Paragraph 4 lists milkweed loss, logging and unpredictable weather. Predators are not mentioned."
+        },
+        {
+          "id": "R-1-10",
+          "stem": "Why does the author mention that the trees \"appear orange\" in paragraph 4?",
+          "options": ["To show how many butterflies gather in one place", "To describe the color of fir trees in autumn", "To explain why the butterflies choose fir trees", "To suggest that the trees are dying"],
+          "answer": "A",
+          "explanation": "The butterflies cover the branches 'so densely' that the trees look orange — the detail emphasizes their huge numbers."
+        }
+      ]
+    },
+    {
+      "id": "R-2",
+      "title": "The Pony Express",
+      "paragraphs": [
+        "In the spring of 1860, a new mail service began operating between St. Joseph, Missouri, and Sacramento, California. Called the Pony Express, it promised to carry letters across nearly 3,000 kilometers of plains, deserts, and mountains in just ten days — less than half the time required by stagecoach. At a time when California was growing rapidly but was still isolated from the eastern states, the promise of fast communication was enormously appealing.",
+        "The system depended on speed and organization. Riders, most of them young and lightweight, carried mail in a leather cover called a mochila, which fit over the saddle and could be moved from one horse to another in seconds. Relay stations were built every 15 to 20 kilometers along the route, where a rider would exchange his tired horse for a fresh one. After covering roughly 120 kilometers, he would hand the mochila to the next rider, who continued the journey without delay.",
+        "Despite its fame, the Pony Express was a financial failure. Sending a letter was expensive — at first five dollars for half an ounce — so relatively few people used the service. The cost of maintaining horses, stations, and staff far exceeded the income. The founders, who had hoped to win a valuable government mail contract, never received one.",
+        "The service ended abruptly in October 1861, only two days after the completion of the transcontinental telegraph, which could transmit messages across the continent in minutes. Although it lasted just eighteen months, the Pony Express became a lasting symbol of the American West, celebrated in books, films, and popular stories for its riders' courage and endurance."
+      ],
+      "questions": [
+        {
+          "id": "R-2-01",
+          "stem": "Which of the following would be the best title for the passage?",
+          "options": ["Life in Nineteenth-Century California", "The Invention of the Telegraph", "How Stagecoaches Crossed the West", "The Rise and Fall of the Pony Express"],
+          "answer": "D",
+          "explanation": "The passage describes the start of the Pony Express, how it worked, why it failed and how it ended — its rise and fall."
+        },
+        {
+          "id": "R-2-02",
+          "stem": "It can be inferred from paragraph 1 that a stagecoach carrying mail along the same route took",
+          "options": ["less than ten days", "exactly ten days", "more than twenty days", "about eighteen months"],
+          "answer": "C",
+          "explanation": "Ten days was 'less than half the time required by stagecoach', so the stagecoach needed more than twenty days."
+        },
+        {
+          "id": "R-2-03",
+          "stem": "The word \"isolated\" in paragraph 1 is closest in meaning to",
+          "options": ["separated", "protected", "crowded", "wealthy"],
+          "answer": "A",
+          "explanation": "California was 'isolated from the eastern states' — far away and cut off, or separated, from them."
+        },
+        {
+          "id": "R-2-04",
+          "stem": "According to paragraph 2, what was a mochila?",
+          "options": ["A type of fast horse", "A relay station on the route", "A leather mail cover that fit over a saddle", "A mail contract with the government"],
+          "answer": "C",
+          "explanation": "The passage defines it directly: 'a leather cover called a mochila, which fit over the saddle'."
+        },
+        {
+          "id": "R-2-05",
+          "stem": "The word \"who\" in the last sentence of paragraph 2 refers to",
+          "options": ["the rider who had covered 120 kilometers", "the next rider", "the founder of the service", "the keeper of the relay station"],
+          "answer": "B",
+          "explanation": "'He would hand the mochila to the next rider, who continued the journey' — 'who' describes the next rider."
+        },
+        {
+          "id": "R-2-06",
+          "stem": "It can be inferred from paragraph 2 that riders were chosen for being lightweight because",
+          "options": ["lighter riders were cheaper to pay", "horses could run faster carrying less weight", "the mochila was very heavy", "the government required it"],
+          "answer": "B",
+          "explanation": "The paragraph begins by saying 'the system depended on speed'. A lighter rider lets the horse run faster."
+        },
+        {
+          "id": "R-2-07",
+          "stem": "According to paragraph 3, why was the Pony Express a financial failure?",
+          "options": ["Its riders often lost the mail.", "It charged too little for its service.", "Its expenses were much greater than its income.", "A telegraph company bought it."],
+          "answer": "C",
+          "explanation": "'The cost of maintaining horses, stations, and staff far exceeded the income.' Note that the price was high, not low."
+        },
+        {
+          "id": "R-2-08",
+          "stem": "The word \"abruptly\" in paragraph 4 is closest in meaning to",
+          "options": ["gradually", "suddenly", "officially", "quietly"],
+          "answer": "B",
+          "explanation": "The service ended 'only two days after' the telegraph was completed — suddenly, without warning."
+        },
+        {
+          "id": "R-2-09",
+          "stem": "All of the following are mentioned about the Pony Express EXCEPT",
+          "options": ["its starting and ending cities", "the cost of sending a letter", "the names of its most famous riders", "the length of time it operated"],
+          "answer": "C",
+          "explanation": "The passage names St. Joseph and Sacramento, the five-dollar price and the eighteen months of operation, but no riders are named."
+        },
+        {
+          "id": "R-2-10",
+          "stem": "The author mentions books and films in paragraph 4 in order to",
+          "options": ["explain why the service failed", "compare the Pony Express with the telegraph", "describe how the mail was delivered", "show that the Pony Express is still remembered"],
+          "answer": "D",
+          "explanation": "Books, films and stories are examples of how the Pony Express 'became a lasting symbol of the American West'."
+        }
+      ]
+    },
+    {
+      "id": "R-3",
+      "title": "The Hudson River School",
+      "paragraphs": [
+        "The Hudson River School was the first major movement in American landscape painting. It emerged in the 1820s, when a young English-born artist named Thomas Cole began painting the wild scenery of New York's Hudson River Valley and the nearby Catskill Mountains. His dramatic canvases, showing towering cliffs, storm clouds, and vast forests, attracted wealthy buyers in New York City and inspired a generation of younger painters to follow his example.",
+        "The artists of the Hudson River School shared a deep admiration for untouched nature. Influenced by the Romantic movement in Europe, they believed that the American wilderness was not merely beautiful but also a sign of the nation's unique character and promise. Many of them made long sketching trips in the summer, hiking into remote areas with pencils and small sets of paints. In the winter they returned to their studios, where they used these sketches to produce large, carefully finished paintings.",
+        "Although their works appear realistic, the painters often rearranged what they had seen. A single painting might combine a mountain from one location, a lake from another, and a sky observed on a different day. Their goal was not to record a particular place exactly but to express an idealized vision of nature's grandeur. Light was especially important; many paintings show golden sunlight breaking through clouds, an effect that later critics associated with a style called luminism.",
+        "By the 1870s, the movement had begun to lose popularity. Collectors increasingly preferred the looser brushwork of French painting, and the Hudson River style came to seem old-fashioned. For decades the paintings were largely ignored. In the twentieth century, however, museums and historians rediscovered them, and today they are valued both as works of art and as records of how nineteenth-century Americans viewed their land."
+      ],
+      "questions": [
+        {
+          "id": "R-3-01",
+          "stem": "What does the passage mainly discuss?",
+          "options": ["The life of Thomas Cole", "A movement in American landscape painting", "The influence of French art on American collectors", "The geography of the Hudson River Valley"],
+          "answer": "B",
+          "explanation": "The passage covers the Hudson River School from its beginnings, through its ideas and methods, to its decline and rediscovery. Cole is only part of paragraph 1."
+        },
+        {
+          "id": "R-3-02",
+          "stem": "According to paragraph 1, Thomas Cole",
+          "options": ["was born in New York City", "studied painting in France", "painted the scenery of the Hudson River Valley", "founded an art museum"],
+          "answer": "C",
+          "explanation": "Cole 'began painting the wild scenery of New York's Hudson River Valley'. He was English-born, not born in New York."
+        },
+        {
+          "id": "R-3-03",
+          "stem": "The word \"vast\" in paragraph 1 is closest in meaning to",
+          "options": ["dark", "ancient", "distant", "huge"],
+          "answer": "D",
+          "explanation": "'Vast' means extremely large — 'huge'."
+        },
+        {
+          "id": "R-3-04",
+          "stem": "According to paragraph 2, the painters viewed the American wilderness as",
+          "options": ["a danger to settlers", "a symbol of the nation's character", "a place to build new cities", "less beautiful than European scenery"],
+          "answer": "B",
+          "explanation": "They believed the wilderness was 'a sign of the nation's unique character and promise'."
+        },
+        {
+          "id": "R-3-05",
+          "stem": "According to paragraph 2, what did the painters typically do in the winter?",
+          "options": ["They traveled to Europe.", "They made sketches outdoors.", "They sold paintings in the Catskills.", "They created finished paintings from their sketches."],
+          "answer": "D",
+          "explanation": "'In the winter they returned to their studios, where they used these sketches to produce large, carefully finished paintings.' Sketching was done in the summer."
+        },
+        {
+          "id": "R-3-06",
+          "stem": "The word \"Their\" in paragraph 3 (\"Their goal was not to record...\") refers to",
+          "options": ["the painters", "the paintings", "the locations", "the clouds"],
+          "answer": "A",
+          "explanation": "It is the painters who had a goal: to express an idealized vision rather than record a place exactly."
+        },
+        {
+          "id": "R-3-07",
+          "stem": "It can be inferred from paragraph 3 that a Hudson River School painting",
+          "options": ["always showed a real place exactly as it looked", "might not show any single real location", "was usually completed in one day", "avoided showing sunlight"],
+          "answer": "B",
+          "explanation": "One painting might combine a mountain, a lake and a sky from different places, so it may not represent any one real location."
+        },
+        {
+          "id": "R-3-08",
+          "stem": "The word \"grandeur\" in paragraph 3 is closest in meaning to",
+          "options": ["magnificence", "danger", "silence", "variety"],
+          "answer": "A",
+          "explanation": "'Grandeur' means impressive greatness or beauty — 'magnificence'."
+        },
+        {
+          "id": "R-3-09",
+          "stem": "According to paragraph 4, why did the movement lose popularity?",
+          "options": ["The painters stopped producing new works.", "Museums refused to display the paintings.", "Collectors came to prefer a different style of painting.", "The Hudson River Valley became heavily developed."],
+          "answer": "C",
+          "explanation": "'Collectors increasingly preferred the looser brushwork of French painting', so the Hudson River style seemed old-fashioned."
+        },
+        {
+          "id": "R-3-10",
+          "stem": "How does the author organize the passage?",
+          "options": ["By tracing the movement from its beginnings to its later rediscovery", "By comparing two famous painters", "By listing the movement's most famous paintings", "By arguing that French painting was superior"],
+          "answer": "A",
+          "explanation": "The paragraphs move in time order: origins (1820s), beliefs and methods, techniques, decline (1870s) and rediscovery (20th century)."
+        }
+      ]
+    },
+    {
+      "id": "R-4",
+      "title": "How Limestone Caves Form",
+      "paragraphs": [
+        "Most of the world's large caves are found in limestone, a rock composed mainly of calcium carbonate. Limestone forms on the floors of warm, shallow seas from the shells and skeletons of marine organisms, which accumulate over millions of years and are slowly compressed into stone. When movements of the Earth's crust later lift these layers above sea level, the stage is set for cave formation.",
+        "The process begins with rain. As rainwater falls through the air and soaks through soil, it absorbs carbon dioxide and becomes a weak acid. This slightly acidic water seeps into cracks in the limestone and gradually dissolves the rock. Over thousands of years, the cracks widen into channels, and the channels may eventually grow into passages and chambers large enough for people to walk through. Geologists estimate that a cave large enough to explore may take 100,000 years or more to form.",
+        "Once a cave has formed and air fills its passages, a second process begins. Water dripping from the ceiling releases some of its carbon dioxide into the air of the cave. As a result, it can no longer hold as much dissolved calcium carbonate, and tiny amounts of the mineral are deposited. Drop by drop, these deposits build icicle-shaped formations called stalactites that hang from the ceiling. Where the water falls to the floor, matching formations called stalagmites grow upward. When a stalactite and a stalagmite meet, they form a column.",
+        "These formations grow extremely slowly, often less than a few centimeters per century, so a single touch can cause lasting damage. The oils from human skin can prevent the mineral from being deposited at that spot. For this reason, many caves that are open to the public do not allow visitors to touch the formations."
+      ],
+      "questions": [
+        {
+          "id": "R-4-01",
+          "stem": "What is the main topic of the passage?",
+          "options": ["The animals that live in caves", "The dangers of exploring caves", "How limestone caves and their formations develop", "Why limestone is used in buildings"],
+          "answer": "C",
+          "explanation": "The passage explains how limestone forms, how water dissolves it into caves, and how stalactites and stalagmites grow."
+        },
+        {
+          "id": "R-4-02",
+          "stem": "According to paragraph 1, limestone is formed from",
+          "options": ["volcanic ash", "the remains of sea creatures", "rainwater", "sand from deserts"],
+          "answer": "B",
+          "explanation": "Limestone forms 'from the shells and skeletons of marine organisms' — the remains of sea creatures."
+        },
+        {
+          "id": "R-4-03",
+          "stem": "The word \"accumulate\" in paragraph 1 is closest in meaning to",
+          "options": ["disappear", "dissolve", "move", "build up"],
+          "answer": "D",
+          "explanation": "Shells and skeletons 'accumulate over millions of years' — they gradually collect, or build up."
+        },
+        {
+          "id": "R-4-04",
+          "stem": "According to paragraph 2, rainwater becomes acidic because it",
+          "options": ["absorbs carbon dioxide", "contains salt from the sea", "is heated underground", "mixes with limestone"],
+          "answer": "A",
+          "explanation": "As it falls and soaks through soil, rainwater 'absorbs carbon dioxide and becomes a weak acid'."
+        },
+        {
+          "id": "R-4-05",
+          "stem": "The word \"it\" in paragraph 3 (\"it can no longer hold...\") refers to",
+          "options": ["the cave", "the ceiling", "the air", "the water"],
+          "answer": "D",
+          "explanation": "The water dripping from the ceiling releases carbon dioxide; as a result, the water can no longer hold as much dissolved mineral."
+        },
+        {
+          "id": "R-4-06",
+          "stem": "According to paragraph 3, what causes minerals to be deposited from dripping water?",
+          "options": ["The water freezes.", "The water releases carbon dioxide into the air.", "The water absorbs more acid.", "The water flows too quickly."],
+          "answer": "B",
+          "explanation": "Water releases carbon dioxide into the cave air, so it cannot hold as much calcium carbonate, and the mineral is deposited."
+        },
+        {
+          "id": "R-4-07",
+          "stem": "The word \"matching\" in paragraph 3 is closest in meaning to",
+          "options": ["corresponding", "smaller", "colorful", "broken"],
+          "answer": "A",
+          "explanation": "Stalagmites are 'matching' formations — they correspond to the stalactites above them, growing up from where the drops land."
+        },
+        {
+          "id": "R-4-08",
+          "stem": "According to the passage, a column is formed when",
+          "options": ["a passage collapses", "two caves join together", "a stalactite meets a stalagmite", "water fills a chamber"],
+          "answer": "C",
+          "explanation": "'When a stalactite and a stalagmite meet, they form a column.'"
+        },
+        {
+          "id": "R-4-09",
+          "stem": "It can be inferred from paragraph 4 that a stalactite one meter long",
+          "options": ["probably took thousands of years to form", "formed in less than a century", "can easily be repaired if it is damaged", "will stop growing if it is photographed"],
+          "answer": "A",
+          "explanation": "At less than a few centimeters per century, 100 centimeters would need several thousand years to grow."
+        },
+        {
+          "id": "R-4-10",
+          "stem": "Why does the author mention the oils from human skin?",
+          "options": ["To describe how caves are formed", "To explain how scientists measure stalactites", "To compare caves with other rock formations", "To explain why visitors are asked not to touch formations"],
+          "answer": "D",
+          "explanation": "Skin oils stop the mineral from being deposited, which is why many caves 'do not allow visitors to touch the formations'."
+        }
+      ]
+    },
+    {
+      "id": "R-5",
+      "title": "The Rise of the Department Store",
+      "paragraphs": [
+        "Before the middle of the nineteenth century, shopping in most cities was a very different experience from what it is today. Small shops specialized in a single type of product, such as cloth, hats, or shoes, and prices were rarely marked. Instead, customers were expected to bargain with the shopkeeper, and anyone who entered a shop was often assumed to be ready to buy.",
+        "The department store changed these customs. Stores such as Le Bon Marché in Paris, which expanded in the 1850s, and later Macy's in New York and Selfridges in London, gathered a wide range of goods under one roof and organized them into separate departments. They introduced fixed prices, clearly displayed on tags, so that every customer paid the same amount. They also encouraged people to browse freely without any obligation to purchase, and many accepted returns of unwanted goods.",
+        "These innovations depended on new technologies and on the growth of cities. Mass production made it possible to stock large quantities of inexpensive goods, while railways and streetcars brought shoppers from the suburbs to the city center. Large plate-glass windows allowed stores to display merchandise to people passing on the street, and electric lighting, introduced in the 1880s, made the interiors bright and inviting.",
+        "The department store also had important social effects. It became one of the first public spaces in which middle-class women could spend time without a male companion, and stores added restaurants, reading rooms, and restrooms to make their visits more comfortable. At the same time, the stores provided thousands of jobs, many of them filled by young women working as sales clerks. Historians often describe the department store as the place where modern consumer culture was born."
+      ],
+      "questions": [
+        {
+          "id": "R-5-01",
+          "stem": "What is the main purpose of the passage?",
+          "options": ["To explain how department stores changed shopping and society", "To compare shops in Paris and New York", "To argue that bargaining is better than fixed prices", "To describe the history of mass production"],
+          "answer": "A",
+          "explanation": "The passage contrasts shopping before and after department stores, explains what made them possible, and describes their social effects."
+        },
+        {
+          "id": "R-5-02",
+          "stem": "According to paragraph 1, before department stores, customers usually",
+          "options": ["paid fixed prices", "bargained over prices", "shopped by mail", "bought many types of goods in one shop"],
+          "answer": "B",
+          "explanation": "'Customers were expected to bargain with the shopkeeper.' Shops sold only one type of product, and prices were rarely marked."
+        },
+        {
+          "id": "R-5-03",
+          "stem": "The word \"obligation\" in paragraph 2 is closest in meaning to",
+          "options": ["desire", "ability", "requirement", "chance"],
+          "answer": "C",
+          "explanation": "To browse 'without any obligation to purchase' means without being required to buy."
+        },
+        {
+          "id": "R-5-04",
+          "stem": "All of the following were introduced or encouraged by department stores EXCEPT",
+          "options": ["fixed prices", "browsing without buying", "returns of unwanted goods", "bargaining with the shopkeeper"],
+          "answer": "D",
+          "explanation": "Bargaining was the old custom described in paragraph 1. Department stores replaced it with fixed prices."
+        },
+        {
+          "id": "R-5-05",
+          "stem": "The word \"their\" in paragraph 4 (\"to make their visits more comfortable\") refers to",
+          "options": ["middle-class women", "male companions", "department stores", "restaurants"],
+          "answer": "A",
+          "explanation": "Stores added restaurants and reading rooms to make the visits of middle-class women — the shoppers just mentioned — more comfortable."
+        },
+        {
+          "id": "R-5-06",
+          "stem": "According to paragraph 3, how did railways and streetcars help department stores?",
+          "options": ["They delivered goods to customers' homes.", "They brought shoppers from the suburbs into the city.", "They lowered the cost of mass production.", "They allowed stores to stay open at night."],
+          "answer": "B",
+          "explanation": "'Railways and streetcars brought shoppers from the suburbs to the city center.'"
+        },
+        {
+          "id": "R-5-07",
+          "stem": "The word \"inviting\" in paragraph 3 is closest in meaning to",
+          "options": ["expensive", "crowded", "attractive", "modern"],
+          "answer": "C",
+          "explanation": "Bright interiors were 'inviting' — attractive and appealing to shoppers."
+        },
+        {
+          "id": "R-5-08",
+          "stem": "It can be inferred from paragraph 3 that department stores could offer inexpensive goods partly because",
+          "options": ["customers no longer bargained", "their buildings were free to rent", "they sold only one type of product", "goods were produced in large quantities"],
+          "answer": "D",
+          "explanation": "'Mass production made it possible to stock large quantities of inexpensive goods.'"
+        },
+        {
+          "id": "R-5-09",
+          "stem": "According to paragraph 4, which of the following is true of the jobs created by department stores?",
+          "options": ["Most were filled by older men.", "They were mostly in factories.", "Many were held by young women working as clerks.", "They required a university education."],
+          "answer": "C",
+          "explanation": "The stores provided thousands of jobs, 'many of them filled by young women working as sales clerks'."
+        },
+        {
+          "id": "R-5-10",
+          "stem": "The phrase \"where modern consumer culture was born\" in paragraph 4 suggests that historians see department stores as",
+          "options": ["a temporary fashion", "a cause of economic decline", "less important than small shops", "the starting point of present-day shopping habits"],
+          "answer": "D",
+          "explanation": "Saying something was 'born' there means it began there — department stores were the origin of modern shopping habits."
+        }
+      ]
+    }
+  ]
+}

@@ -22,6 +22,8 @@ Then open **http://localhost:3000**.
 
 The first time the app runs, it creates a small database in `data/`. There's nothing else to set up. Each computer keeps its own history.
 
+**Using an AI assistant (Claude Code, Codex, Cursor…)?** Open this folder in it and say *"set up and run this app for me"*. It will follow the step-by-step guide in [AGENTS.md](AGENTS.md).
+
 ## What's inside
 
 | | |
